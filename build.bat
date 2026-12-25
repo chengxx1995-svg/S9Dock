@@ -25,14 +25,14 @@ echo [S9Dock] Building with MSVC...
 rc /nologo /i src /fo build\S9Dock.res src\S9Dock.rc
 if errorlevel 1 exit /b 1
 
-cl /nologo /EHsc /O2 /MT /utf-8 /DUNICODE /D_UNICODE /D_CRT_SECURE_NO_WARNINGS ^
+cl /nologo /std:c++17 /EHsc /O2 /MT /utf-8 /DUNICODE /D_UNICODE /D_CRT_SECURE_NO_WARNINGS ^
     src\S9Dock.cpp build\S9Dock.res ^
     /Fe:build\S9Dock.exe /Fo:build\ ^
     /link /SUBSYSTEM:WINDOWS ^
     user32.lib gdi32.lib gdiplus.lib hid.lib setupapi.lib dwmapi.lib ole32.lib shell32.lib advapi32.lib uuid.lib
 if errorlevel 1 exit /b 1
 
-cl /nologo /EHsc /O2 /MT /utf-8 /DUNICODE /D_UNICODE ^
+cl /nologo /std:c++17 /EHsc /O2 /MT /utf-8 /DUNICODE /D_UNICODE ^
     src\hidprobe.cpp ^
     /Fe:build\hidprobe.exe /Fo:build\ ^
     /link /SUBSYSTEM:CONSOLE ^
