@@ -1,0 +1,29 @@
+# Build outputs
+build/
+dist/
+*.exe
+*.pdb
+*.obj
+*.o
+*.res
+*.ilk
+*.exp
+*.lib
+
+# Backups and logs
+*.bak
+*.bak*
+*.log
+*.tmp
+
+# IDE & editor
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+
+# OS generated
+Thumbs.db
+Desktop.ini
+.DS_Store
